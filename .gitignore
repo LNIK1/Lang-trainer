@@ -1,0 +1,77 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+pip-wheel-metadata/
+
+# PyInstaller
+*.spec
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+venv.bak/
+venv*/
+
+# VS Code
+.vscode/
+
+# IDEs
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and reports
+logs/
+*.log
+coverage.xml
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Type checkers / caches
+.mypy_cache/
+.cache/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Secrets / local config (do NOT commit API keys)
+config.py
+.env
+.env.*
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+
+# Other common files to ignore
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+
+# Build artifacts
+build/
+dist/
+*.manifest
+*.spec

@@ -1,0 +1,8 @@
+PyQt5
+requests
+speechrecognition
+pyttsx3
+pyaudio
+gTTS
+playsound==1.2.2
+transformers
